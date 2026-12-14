@@ -40,6 +40,7 @@
 !/conf/scheme.conf
 !/conf/smileys.conf
 !/conf/wordblock.conf
+!/conf/userscript.js
 /data/attic/*
 /data/cache/*
 /data/index/*

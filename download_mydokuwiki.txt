@@ -47,6 +47,19 @@ unzip master.zip
 rm master.zip
 mv dokuwiki-plugin-move-master move
 
+
+
+##to test:
+wget https://github.com/cosmocode/dokuwiki-plugin-imgpaste/archive/refs/heads/master.zip
+unzip master.zip
+rm master.zip
+mv dokuwiki-plugin-imgpaste imgpaste
+
+
+
+
+
+
 wget https://github.com/g-user/dokuwiki-plugin-fetchmedia/archive/master.zip
 unzip master.zip
 rm master.zip
